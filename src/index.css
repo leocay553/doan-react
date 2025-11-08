@@ -1,0 +1,72 @@
+.example-container {
+  max-width: 600px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f9f9f9;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+
+} /* <--- Dấu đóng ngoặc cho .example-container */
+
+.example-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.user-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.user-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+}
+
+
+.user-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+button {
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 6px;
+  color: red;
+  transition: background 0.2s, transform 0.1s;
+  margin-left: auto;
+}
+
+button:hover {
+  background: rgba(255, 0, 0, 0.1);
+  transform: scale(1.05);
+}
+ /* slider */
+.custom-slider {
+  height: 8px;
+  background: #ccc;
+  border-radius: 4px;
+  margin-top: 8px;
+}
+
+.custom-slider .thumb {
+  height: 20px;
+  width: 20px;
+  background-color: #007bff;
+  border-radius: 50%;
+  cursor: grab;
+}

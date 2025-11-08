@@ -1,0 +1,45 @@
+/* ===== Global Light/Dark Mode ===== */
+body.light-mode {
+  background-color: #ffffff;
+  color: #111;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode {
+  background-color: #121212;
+  color: #f5f5f5;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Áp dụng cho toàn bộ layout */
+.ant-layout,
+.ant-layout-content,
+.ant-layout-footer {
+  background-color: inherit !important;
+  color: inherit !important;
+}
+
+/* Sản phẩm, card, div, section chung */
+.product-item,
+.ant-card,
+.ant-drawer-body {
+  background-color: inherit !important;
+  color: inherit !important;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Nút, link */
+a {
+  color: inherit;
+}
+
+a:hover {
+  color: #1890ff;
+}
+
+/* Footer tự đổi màu */
+footer {
+  background-color: inherit !important;
+  color: inherit !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
