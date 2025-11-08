@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/doan-react/static/css/main.0402ce53.css",
+    "main.js": "/doan-react/static/js/main.a91d37db.js",
+    "static/media/2.png": "/doan-react/static/media/2.97c58a78607a6ae01ab7.png",
+    "index.html": "/doan-react/index.html",
+    "main.0402ce53.css.map": "/doan-react/static/css/main.0402ce53.css.map",
+    "main.a91d37db.js.map": "/doan-react/static/js/main.a91d37db.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0402ce53.css",
+    "static/js/main.a91d37db.js"
+  ]
+}
